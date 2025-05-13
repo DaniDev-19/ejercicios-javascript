@@ -1,0 +1,16 @@
+{
+    "nombre": "juan pumpi",
+    "edad": 34,
+    "estudiante": false,
+    "direccion":{
+
+        "calle": "ave. primera calle",       
+        "ciudad": "san felipe"
+},
+"telefonos":[
+
+    "123-456-790",
+    "987-453-321"
+
+    ]
+} 

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>json</title>
+</head>
+<body>
+    <div id="nombre">
+        <script>
+            let datoJson;
+            fetch('persona.json') //solicito mi url json para obtener los datos  
+                .then(res => res.json())
+                .then((salida) =>{
+                    datoJson = salida;
+
+                    let elementoTexto = document.getElementById("nombre");
+                    elementoTexto.textContent = datoJson.direccion.calle;
+                })
+                .catch(function(error) {alert(error)});//atrapar errores o manejo de errores
+        </script>
+    </div>
+</body>
+</html>

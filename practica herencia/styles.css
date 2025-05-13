@@ -1,0 +1,50 @@
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: cadetblue;
+    text-shadow: 2px 2px 4px gray;
+    font-size: 40px;
+    text-align: center;
+}
+button{
+    background-color: cadetblue;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+    position: relative;
+    justify-content: center;
+    left: 35em;
+    font-size: 16px;
+    margin: 4px 2px;
+    border-radius: 5px;
+    cursor: pointer;
+    overflow: none;
+    
+    
+}
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+li{
+    background-color: bisque;
+    padding: 8px;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+}
+@media screen and (max-width: 600px){
+    button {
+        display: inline-block;
+        position: sticky;
+        left: 11.5em;
+        justify-content: center;
+        transition: all ease 5;
+    }
+    body{
+        margin: auto;
+        background-color: rgb(43, 41, 41);
+    }
+}

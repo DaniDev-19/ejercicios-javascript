@@ -1,0 +1,20 @@
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:slategrey;
+    font-size: 50px;
+}
+
+input[type="number"]{
+    width: 5em;
+    height: 2em;
+    border: 1px transparent;
+    border-radius: 28px;
+    background-color: rgba(214, 204, 204, 0.712);
+    color: blue;
+    outline: none;
+    padding: 15px;
+    cursor: pointer ;
+}
+::placeholder{
+    color: black;
+}
