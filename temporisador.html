@@ -1,22 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="Es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>temporizador</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body onload="comenzarReloj()">
-    <input type="number" id="tiempoelegido" placeholder="number">
-    <button onclick="comenzarTiempo()">Alarma</button>
-    <h1 id="textoalarma">00:00:00</h1>
-    
-    <audio id="audioalarma" >
-        <source src="sonido/yamete-kudasai-mp3-(original)-made-with-Voicemod.mp3" type="audio/mpeg">
-        sin sonido 
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>temporizador</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body onload="comenzarReloj()">
+        <input type="number" id="tiempoelegido" placeholder="number" />
+        <button onclick="comenzarTiempo()">Alarma</button>
+        <h1 id="textoalarma">00:00:00</h1>
 
-    </audio>
+        <audio id="audioalarma">
+            <source
+                src="sonido/yamete-kudasai-mp3-(original)-made-with-Voicemod.mp3"
+                type="audio/mpeg"
+            />
+            sin sonido
+        </audio>
 
-    <script src="temporisador.js"></script>    
-</body>
+        <script src="temporisador.js"></script>
+    </body>
 </html>
